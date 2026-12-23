@@ -687,6 +687,7 @@
         const data = await api(`/api/${base}/${id}/delete`, { method: 'POST', body: JSON.stringify({ password }) });
         closeModal();
         toast(data.message || '삭제했어요.');
+        refreshConfig();
         if (targetType === 'post') {
           location.hash = buildListHash({});
         } else {
@@ -742,6 +743,7 @@
           }),
         });
         toast(data.message || '답글을 등록했어요.');
+        refreshConfig();
         await loadDetail(state.detail.postId);
       } catch (e) {
         errEl.textContent = e.message;
@@ -911,6 +913,7 @@
           }),
         });
         toast(data.message || '댓글을 등록했어요.');
+        refreshConfig();
         await loadDetail(state.detail.postId);
       } catch (e) {
         errEl.textContent = e.message || '댓글을 등록하지 못했어요.';
