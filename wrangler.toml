@@ -1,0 +1,13 @@
+name = "sajang-talk"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+# Cloudflare D1 바인딩 — 계정의 D1 무료 슬롯(10개)이 가득 차 있어 kw-analyzer-db 안에 sj_ 프리픽스 테이블로 저장한다.
+[[d1_databases]]
+binding = "DB"
+database_name = "kw-analyzer-db"
+database_id = "8a6e999e-562d-4610-a96b-cf30a855a3e4"
+
+[vars]
+# Turnstile 위젯 sajang-talk (sajang.1yeol.com) — 사이트 키는 공개 값, 비밀 키는 Pages secret TURNSTILE_SECRET_KEY.
+TURNSTILE_SITE_KEY = "0x4AAAAAAG94TbCP4gXI4Jwh"

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사장톡 — 자영업자 익명 커뮤니티 | 배달 수수료·세금·손님 썰·장사 고민</title>
+  <meta name="description" content="가입 없이 익명으로 쓰는 자영업자·소상공인 커뮤니티. 배달앱 수수료, 매출·정산, 세무·대출·지원금, 알바·손님·진상 썰, 자유·노하우를 사장님끼리 편하게 나눕니다.">
+  <link rel="canonical" href="https://sajang.1yeol.com/">
+  <meta name="robots" content="index, follow">
+  <meta name="google-adsense-account" content="ca-pub-3132562341790872">
+  <meta name="theme-color" content="#e8590c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="사장톡">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="사장톡 — 자영업자 익명 커뮤니티">
+  <meta property="og:description" content="가입 없이 익명으로 쓰는 자영업자·소상공인 게시판. 배달앱 수수료, 매출·정산, 세무·대출·지원금, 알바·손님·진상 썰을 사장님끼리 나눕니다.">
+  <meta property="og:url" content="https://sajang.1yeol.com/">
+  <meta property="og:image" content="https://sajang.1yeol.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="사장톡 — 자영업자 익명 커뮤니티">
+  <meta name="twitter:description" content="가입 없이 익명으로 쓰는 자영업자·소상공인 게시판. 배달앱 수수료, 세금, 손님 썰을 사장님끼리 나눕니다.">
+  <meta name="twitter:image" content="https://sajang.1yeol.com/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3132562341790872" crossorigin="anonymous"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"사장톡","alternateName":"사장톡 — 자영업자 익명 커뮤니티","url":"https://sajang.1yeol.com/","description":"가입 없이 익명으로 쓰는 자영업자·소상공인 커뮤니티. 배달앱 수수료, 매출·정산, 세무·대출·지원금, 알바·손님·진상 썰, 자유·노하우를 나눕니다.","inLanguage":"ko","publisher":{"@type":"Organization","name":"사장톡","url":"https://sajang.1yeol.com/"}}</script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="사장톡 홈">
+        <span class="brand-logo" aria-hidden="true">🏪</span>
+        <span class="brand-text"><strong>사장톡</strong><small>자영업자 익명 게시판</small></span>
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="#/" class="nav-link">게시판</a>
+        <a href="#/?tab=concept" class="nav-link">개념글</a>
+        <a href="#/?tab=best" class="nav-link">베스트</a>
+        <button id="btn-write" class="btn btn-primary" type="button">✏️ 글쓰기</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <main id="main" class="main-col">
+      <p class="safety-note">🛡️ 실제 <strong>상호·성명·전화번호·계좌번호</strong> 같은 개인정보는 글·댓글에 적지 마세요. 가입 없이 익명으로 쓰고, 글마다 <strong>IP 앞 두 자리</strong>만 표시됩니다.</p>
+
+      <!-- 상단 디스플레이 광고 -->
+      <aside class="ad-wrap ad-top" id="ad-top" aria-label="광고">
+        <span class="ad-label">광고</span>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3132562341790872" data-ad-slot="__AD_TOP__" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <!-- ── 목록 화면 ── -->
+      <section id="view-list" class="view" aria-label="글 목록">
+        <div class="board-head">
+          <div>
+            <h1 class="board-title">사장님들의 솔직한 이야기</h1>
+            <p class="board-sub" id="board-stats">오늘도 장사하느라 고생 많으셨어요.</p>
+          </div>
+        </div>
+
+        <nav class="tabs" id="tabs" role="tablist" aria-label="글 정렬">
+          <button type="button" class="tab is-active" data-tab="all" role="tab" aria-selected="true">전체글</button>
+          <button type="button" class="tab" data-tab="concept" role="tab" aria-selected="false">개념글 <span class="tab-hint">공감 5+</span></button>
+          <button type="button" class="tab" data-tab="best" role="tab" aria-selected="false">실시간 베스트 <span class="tab-hint">48시간</span></button>
+        </nav>
+
+        <div class="filters">
+          <div class="chip-row" id="category-chips" role="group" aria-label="말머리 필터"></div>
+          <div class="chip-row" id="industry-chips" role="group" aria-label="업종 필터"></div>
+          <form id="search-form" class="search-row" role="search" autocomplete="off">
+            <label class="sr-only" for="search-input">글 검색</label>
+            <input id="search-input" type="search" maxlength="40" placeholder="제목·내용 검색 (예: 수수료, 부가세)" enterkeyhint="search">
+            <button type="submit" class="btn">검색</button>
+          </form>
+        </div>
+
+        <div id="list-error" class="banner banner-error" role="alert" hidden></div>
+        <ul id="post-list" class="post-list" aria-live="polite"></ul>
+        <div id="list-empty" class="empty" hidden>조건에 맞는 글이 없어요. 첫 글을 써 보세요!</div>
+        <nav id="pagination" class="pagination" aria-label="페이지 이동"></nav>
+      </section>
+
+      <!-- ── 글 상세 화면 ── -->
+      <section id="view-detail" class="view" aria-label="글 상세" hidden>
+        <button id="btn-back" class="btn btn-ghost" type="button">← 목록으로</button>
+        <div id="detail-error" class="banner banner-error" role="alert" hidden></div>
+        <article id="post-article" class="post-article"></article>
+
+        <!-- 본문 중간 인아티클 광고 (상세 화면에서만 노출) -->
+        <aside class="ad-wrap ad-mid" id="ad-mid" aria-label="광고" hidden>
+          <span class="ad-label">광고</span>
+          <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-3132562341790872" data-ad-slot="__AD_MID__"></ins>
+        </aside>
+
+        <section id="comments-section" class="comments-section" aria-label="댓글">
+          <div class="comments-head">
+            <h2 class="comments-title">💬 댓글 <span id="comment-count">0</span></h2>
+            <p class="comments-hint">욕설·광고·개인정보가 담긴 댓글은 신고해 주세요. 신고 3회 누적 시 자동으로 가려집니다.</p>
+          </div>
+          <ul id="comment-list" class="comment-list"></ul>
+
+          <form id="comment-form" class="comment-form" autocomplete="off">
+            <h3 class="form-title">댓글 쓰기</h3>
+            <div class="form-row form-row-2">
+              <div class="field">
+                <label for="c-nickname">닉네임</label>
+                <input id="c-nickname" name="nickname" type="text" maxlength="12" placeholder="ㅇㅇ">
+              </div>
+              <div class="field">
+                <label for="c-password">삭제 비밀번호 (숫자 4자리)</label>
+                <input id="c-password" name="password" type="password" inputmode="numeric" maxlength="4" pattern="\d{4}" placeholder="0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="c-body">댓글 내용</label>
+              <textarea id="c-body" name="body" rows="3" maxlength="500" placeholder="서로에게 힘이 되는 말을 남겨 주세요. (개인정보·연락처 금지)" required></textarea>
+            </div>
+            <input class="hp-field" id="c-website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="turnstile-wrap" id="comment-turnstile" aria-label="자동 등록 방지 인증"></div>
+            <div class="form-actions">
+              <span class="form-error" id="comment-error" role="alert"></span>
+              <button type="submit" class="btn btn-primary" id="btn-submit-comment">댓글 등록</button>
+            </div>
+          </form>
+        </section>
+      </section>
+
+      <!-- ── 글쓰기 화면 ── -->
+      <section id="view-write" class="view" aria-label="글쓰기" hidden>
+        <button id="btn-write-cancel" class="btn btn-ghost" type="button">← 목록으로</button>
+        <div class="write-card">
+          <h2 class="write-title">✏️ 글쓰기</h2>
+          <p class="write-note">가입 없이 <strong>익명</strong>으로 씁니다. 실제 상호·성명·전화번호·계좌번호 같은 <strong>개인정보는 적지 마세요</strong>. 광고·불법 금융·도박·성인·스팸 링크는 자동으로 차단됩니다.</p>
+          <form id="write-form" autocomplete="off">
+            <div class="form-row form-row-2">
+              <div class="field">
+                <label for="w-category">말머리</label>
+                <select id="w-category" name="category" required></select>
+              </div>
+              <div class="field">
+                <label for="w-industry">업종</label>
+                <select id="w-industry" name="industry" required></select>
+              </div>
+            </div>
+            <div class="form-row form-row-2">
+              <div class="field">
+                <label for="w-nickname">닉네임 (선택)</label>
+                <input id="w-nickname" name="nickname" type="text" maxlength="12" list="nick-presets" placeholder="ㅇㅇ 또는 치킨집">
+                <datalist id="nick-presets">
+                  <option value="ㅇㅇ"></option>
+                  <option value="치킨집"></option>
+                  <option value="카페사장"></option>
+                  <option value="식당"></option>
+                  <option value="배달만"></option>
+                  <option value="미용실"></option>
+                  <option value="소매점"></option>
+                  <option value="분식집"></option>
+                </datalist>
+              </div>
+              <div class="field">
+                <label for="w-password">삭제 비밀번호 (숫자 4자리)</label>
+                <input id="w-password" name="password" type="password" inputmode="numeric" maxlength="4" pattern="\d{4}" placeholder="0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="w-title">제목 <span class="field-hint">2~60자</span></label>
+              <input id="w-title" name="title" type="text" maxlength="60" minlength="2" placeholder="예) 배달앱 수수료 30% 찍히는 거 보고 현타 왔습니다" required>
+            </div>
+            <div class="field">
+              <label for="w-body">본문 <span class="field-hint">10~3,000자 · 줄바꿈 자유 · 유튜브 링크는 임베드됩니다</span></label>
+              <textarea id="w-body" name="body" rows="10" maxlength="3000" placeholder="사장님들의 이야기를 편하게 적어 주세요." required></textarea>
+            </div>
+            <input class="hp-field" id="w-website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="turnstile-wrap" id="write-turnstile" aria-label="자동 등록 방지 인증"></div>
+            <div class="form-actions">
+              <span class="form-error" id="write-error" role="alert"></span>
+              <button type="submit" class="btn btn-primary" id="btn-submit-post">글 등록</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 하단 멀티플렉스 광고 -->
+      <aside class="ad-wrap ad-bottom" id="ad-bottom" aria-label="광고">
+        <span class="ad-label">광고</span>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3132562341790872" data-ad-slot="__AD_BOTTOM__" data-ad-format="autorelaxed"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+    </main>
+
+    <aside class="side-col" aria-label="사장님에게 도움되는 곳">
+      <section class="widget">
+        <h2 class="widget-title">🧾 사장님에게 도움되는 곳</h2>
+        <ul class="widget-links">
+          <li><a href="https://krfinanceman.com" target="_blank" rel="noopener">krfinanceman.com<small>금융·절세·보험 가이드</small></a></li>
+          <li><a href="https://welfare.1yeol.com" target="_blank" rel="noopener">welfare.1yeol.com<small>소상공인 지원금 찾기</small></a></li>
+          <li><a href="https://biz.1yeol.com" target="_blank" rel="noopener">biz.1yeol.com<small>사업자 진위 조회</small></a></li>
+          <li><a href="https://tax.1yeol.com" target="_blank" rel="noopener">tax.1yeol.com<small>연말정산·세금 계산</small></a></li>
+        </ul>
+      </section>
+      <section class="widget">
+        <h2 class="widget-title">📌 게시판 규칙</h2>
+        <ul class="rules">
+          <li>가입 없이 익명으로 씁니다. 글마다 IP 앞 두 자리만 표시됩니다.</li>
+          <li>상호·성명·전화번호·계좌번호 등 개인정보는 적지 마세요.</li>
+          <li>광고·불법 금융·도박·성인·스팸 링크는 자동으로 차단됩니다.</li>
+          <li>공감(추천) 5개 이상이면 개념글로 올라갑니다.</li>
+          <li>신고 3회 누적된 글·댓글은 자동으로 가려집니다.</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">🏪 사장톡 — 자영업자 익명 커뮤니티</p>
+      <p class="footer-note">게시글은 작성자의 개인 의견이며, 회원가입·실명 인증이 없는 익명 게시판입니다. 실제 상호·성명·연락처 등 개인정보는 입력하지 마세요.</p>
+      <nav class="footer-nav" aria-label="하단 메뉴">
+        <a href="#/">게시판</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/admin" rel="nofollow">관리자</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- 공용 모달: 비밀번호 확인 / 신고 -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" type="button" aria-label="닫기">✕</button>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-actions">
+        <span id="modal-error" class="form-error" role="alert"></span>
+        <button id="modal-cancel" class="btn btn-ghost" type="button">취소</button>
+        <button id="modal-confirm" class="btn btn-primary" type="button">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

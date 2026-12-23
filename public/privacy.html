@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보처리방침 — 사장톡</title>
+  <meta name="description" content="사장톡(sajang.1yeol.com) 개인정보처리방침입니다. 가입 없는 익명 게시판에서 처리하는 정보(닉네임·비밀번호 해시·IP 앞 두 자리·IP 해시)와 보관 기간, 광고 쿠키를 안내합니다.">
+  <link rel="canonical" href="https://sajang.1yeol.com/privacy">
+  <meta name="robots" content="index, follow">
+  <meta name="google-adsense-account" content="ca-pub-3132562341790872">
+  <meta name="theme-color" content="#e8590c">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .privacy-body { max-width: 820px; padding-top: 18px; padding-bottom: 34px; }
+    .privacy-body h1 { font-size: 24px; margin: 0 0 4px; }
+    .privacy-body .updated { color: var(--muted); font-size: 12.5px; margin: 0 0 14px; }
+    .privacy-body .lead { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 11px 13px; font-size: 14px; }
+    .privacy-body h2 { font-size: 17px; margin: 22px 0 8px; padding-top: 4px; }
+    .privacy-body p, .privacy-body li { font-size: 14.5px; line-height: 1.75; color: var(--text-soft); }
+    .privacy-body ul { padding-left: 20px; }
+    .privacy-body code { background: var(--surface-3); padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+    .back-row { margin-top: 22px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-logo" aria-hidden="true">🏪</span>
+        <span class="brand-text"><strong>사장톡</strong><small>자영업자 익명 게시판</small></span>
+      </a>
+      <a class="nav-link" href="/">← 게시판으로</a>
+    </div>
+  </header>
+
+  <main class="wrap privacy-body">
+    <h1>개인정보처리방침</h1>
+    <p class="updated">시행일: 2026년 12월 23일</p>
+    <p class="lead">사장톡(이하 “서비스”, https://sajang.1yeol.com)은 <strong>회원가입·로그인 없이</strong> 이용하는 자영업자 익명 커뮤니티입니다. 서비스가 어떤 정보를 어떤 목적으로 처리하고 얼마나 보관하는지 아래와 같이 안내합니다.</p>
+
+    <h2>1. 처리하는 정보와 목적</h2>
+    <ul>
+      <li><strong>닉네임</strong> — 글·댓글에 표시하기 위해 사용합니다. 기본값은 ‘ㅇㅇ’이며, 이용자가 자유롭게 바꿀 수 있습니다. 실명일 필요는 없습니다.</li>
+      <li><strong>삭제 비밀번호(숫자 4자리)</strong> — 본인 글·댓글을 삭제할 때 확인하기 위해 사용합니다. 원문은 저장하지 않고, 글마다 다른 무작위 소금(salt)을 붙여 SHA-256으로 해시한 값만 저장합니다.</li>
+      <li><strong>IP 앞 두 자리(예: 121.134)</strong> — 익명 게시판에서 같은 동네·통신사대역 이용자를 구분하는 참고 표시로 글·댓글에 공개 표시합니다. IP 주소 전체는 화면에 표시하지 않습니다.</li>
+      <li><strong>IP 해시</strong> — 원래 IP 주소에 <code>sajang-talk:</code> 접두어를 붙여 SHA-256으로 해시한 32자 값만 저장합니다. 같은 이용자의 중복 공감·비추천·신고 방지, 짧은 시간 연속 등록(도배) 제한, 운영자의 스팸 IP 차단에만 사용합니다.</li>
+      <li><strong>글·댓글 내용, 조회수, 공감·비추천·신고 기록</strong> — 게시판 운영과 통계(일별 글·댓글·조회수)를 위해 저장합니다. 신고가 3회 누적된 글·댓글은 자동으로 가려집니다.</li>
+      <li><strong>브라우저 저장소(localStorage)</strong> — 중복 추천 방지용 익명 키와 내가 누른 공감·비추천 표시, 닉네임·업종 기억을 위해 이용자의 브라우저에만 저장합니다. 서버로는 익명 키만 전송됩니다.</li>
+    </ul>
+
+    <h2>2. 보관 기간</h2>
+    <ul>
+      <li>글·댓글·공감·비추천·신고 기록: 게시글이 삭제되거나 운영자가 삭제할 때까지 보관합니다.</li>
+      <li>속도 제한 기록(IP 해시 기반): 24시간이 지나면 자동으로 삭제합니다.</li>
+      <li>일별 조회수 통계: 날짜별 합계 숫자만 저장하며 개인을 식별할 수 없습니다.</li>
+      <li>IP 해시 차단 목록: 차단을 해제할 때까지 보관합니다.</li>
+    </ul>
+
+    <h2>3. 개인정보 입력 금지 안내</h2>
+    <p>서비스는 익명 게시판입니다. 글·댓글에 <strong>실제 상호(가게 이름), 성명, 전화번호, 계좌번호, 주민등록번호</strong> 등 개인을 식별할 수 있는 정보를 적지 마세요. 전화번호·단축 링크·광고성 문구 등은 자동 필터로 차단되며, 운영자가 발견 시 가리거나 삭제할 수 있습니다.</p>
+
+    <h2>4. 쿠키·광고</h2>
+    <p>서비스는 회원 정보를 수집하지 않으며, 로그인 목적의 쿠키를 사용하지 않습니다. (운영자용 <code>/admin</code> 페이지에만 관리자 세션 쿠키가 사용됩니다.) 페이지에는 Google AdSense 광고가 게재되며, Google 및 광고 파트너가 광고 게재·측정을 위해 쿠키를 사용할 수 있습니다. Google의 광고 쿠키 사용 방식은 Google 개인정보처리방침 및 광고 설정에서 확인·관리할 수 있습니다.</p>
+
+    <h2>5. 제3자 제공</h2>
+    <p>서비스는 자동 등록 방지를 위해 Cloudflare Turnstile을 사용하며, 그 밖에 법령에 따른 경우를 제외하고 개인정보를 제3자에게 판매하거나 제공하지 않습니다.</p>
+
+    <h2>6. 이용자의 권리와 문의</h2>
+    <p>본인 글·댓글은 작성할 때 정한 숫자 4자리 비밀번호로 삭제할 수 있습니다. 그 밖에 게시글 삭제·차단 해제 등 문의는 <a href="mailto:fly9496@gmail.com">fly9496@gmail.com</a>으로 보내주세요. 본 방침은 변경될 수 있으며, 변경 시 이 페이지에 시행일과 함께 게시합니다.</p>
+
+    <p class="back-row"><a class="btn" href="/">← 게시판으로 돌아가기</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">🏪 사장톡 — 자영업자 익명 커뮤니티</p>
+      <p class="footer-note">게시글은 작성자의 개인 의견이며, 회원가입·실명 인증이 없는 익명 게시판입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>
