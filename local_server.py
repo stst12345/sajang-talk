@@ -34,7 +34,7 @@ SEED_SQL = (ROOT / "seed.sql").read_text(encoding="utf-8")
 SITE_URL = "https://sajang.1yeol.com"
 SITE_NAME = "사장톡"
 ADSENSE_CLIENT = "ca-pub-3132562341790872"
-ADSENSE_SLOTS = {"top": "__AD_TOP__", "mid": "__AD_MID__", "bottom": "__AD_BOTTOM__"}
+ADSENSE_SLOTS = {"top": "7802302382", "mid": "7830222545", "bottom": "6560363742"}
 ADSENSE_ENABLED = True
 
 CATEGORIES = {

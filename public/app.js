@@ -5,7 +5,7 @@
   const FALLBACK_CONFIG = {
     siteUrl: 'https://sajang.1yeol.com',
     siteName: '사장톡',
-    adsense: { client: 'ca-pub-3132562341790872', enabled: true, slots: { top: '__AD_TOP__', mid: '__AD_MID__', bottom: '__AD_BOTTOM__' } },
+    adsense: { client: 'ca-pub-3132562341790872', enabled: true, slots: { top: '7802302382', mid: '7830222545', bottom: '6560363742' } },
     turnstileEnabled: false,
     turnstileSiteKey: '',
     turnstileTestMode: false,
