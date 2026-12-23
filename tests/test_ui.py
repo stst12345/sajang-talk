@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+import local_server as LS  # noqa: E402
 from local_server import create_server, ip_hash  # noqa: E402
 from playwright.sync_api import sync_playwright  # noqa: E402
 
@@ -113,8 +114,9 @@ def main():
             check("첫 위젯 krfinanceman", page.locator(".widget-links a").first.get_attribute("href"), "https://krfinanceman.com")
             check("개인정보 안내 노출", page.locator(".safety-note").is_visible(), True)
             check("가로 넘침 0 (홈)", overflow_x(page), 0)
-            check_true("광고 3슬롯 DOM", page.locator("ins.adsbygoogle[data-ad-slot]").count() == 3)
-            check("상단 광고 slot", page.locator("ins.adsbygoogle[data-ad-slot]").nth(0).get_attribute("data-ad-slot") is not None, True)
+            check("목록 화면 광고 ins 2개(상단·하단)", page.locator("ins.adsbygoogle[data-ad-slot]").count(), 2)
+            check("상단 광고 slot", page.locator("ins.adsbygoogle[data-ad-slot]").nth(0).get_attribute("data-ad-slot"), LS.ADSENSE_SLOTS["top"])
+            check("하단 광고 slot", page.locator("ins.adsbygoogle[data-ad-slot]").nth(1).get_attribute("data-ad-slot"), LS.ADSENSE_SLOTS["bottom"])
             page.screenshot(path=str(SHOTS / "ui-01-home.png"))
 
             # 탭: 개념글
@@ -170,6 +172,8 @@ def main():
             check("대댓글 1개", page.locator("#comment-list .comment-item.is-reply").count(), 1)
             check_true("목록 화면 숨김", page.is_hidden("#view-list"))
             check("중간 광고 활성", page.is_visible("#ad-mid"), True)
+            check("중간 광고 ins 주입", page.locator("#ad-mid ins.adsbygoogle[data-ad-slot]").count(), 1)
+            check("중간 광고 slot", page.locator("#ad-mid ins.adsbygoogle").get_attribute("data-ad-slot"), LS.ADSENSE_SLOTS["mid"])
             check("가로 넘침 0 (상세)", overflow_x(page), 0)
             page.screenshot(path=str(SHOTS / "ui-02-detail.png"))
 

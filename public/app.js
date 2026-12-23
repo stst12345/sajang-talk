@@ -560,10 +560,18 @@
     if (!ad) return;
     const cfg = state.config.adsense || {};
     if (!cfg.enabled) return;
-    ad.hidden = false;
     if (!state.midAdPushed) {
+      // 숨김 상태에서 인아티클 <ins>가 DOM에 있으면 하단 멀티플렉스 push가 밀리므로,
+      // 상세 진입 시점에 template에서 꺼내 붙이고 바로 push한다.
+      const tpl = $('#ad-mid-template');
+      if (tpl && tpl.content && !ad.querySelector('ins.adsbygoogle')) {
+        ad.appendChild(tpl.content.cloneNode(true));
+      }
+      ad.hidden = false;
       state.midAdPushed = true;
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) { /* ignore */ }
+    } else {
+      ad.hidden = false;
     }
   }
 

@@ -94,10 +94,12 @@
         <div id="detail-error" class="banner banner-error" role="alert" hidden></div>
         <article id="post-article" class="post-article"></article>
 
-        <!-- 본문 중간 인아티클 광고 (상세 화면에서만 노출) -->
+        <!-- 본문 중간 인아티클 광고 (상세 화면에서만 노출 — 숨김 상태에서 push하면 광고가 밀리므로 template로 두고 상세 진입 시 주입) -->
+        <template id="ad-mid-template">
+          <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-3132562341790872" data-ad-slot="7830222545"></ins>
+        </template>
         <aside class="ad-wrap ad-mid" id="ad-mid" aria-label="광고" hidden>
           <span class="ad-label">광고</span>
-          <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-3132562341790872" data-ad-slot="7830222545"></ins>
         </aside>
 
         <section id="comments-section" class="comments-section" aria-label="댓글">
